@@ -1,0 +1,75 @@
+body {
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+#input-container {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+#input-container input,
+#input-container button {
+  padding: 10px;
+  font-size: 16px;
+  margin-right: 5px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+}
+
+#input-container button {
+  background: #0078d4;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#input-container button:hover {
+  background: #005ea3;
+}
+
+.clock {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.unit {
+  text-align: center;
+}
+
+.unit p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #555;
+  letter-spacing: 2px;
+}
+
+.digits {
+  display: flex;
+  gap: 10px;
+}
+
+.digit {
+  width: 70px;
+  height: 90px;
+  background: #222;
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.digit.change {
+  transform: scale(1.2);
+  background: #444;
+}

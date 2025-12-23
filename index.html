@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Countdown</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="input-container">
+    <label for="target-date">Fecha y hora objetivo:</label>
+    <input type="datetime-local" id="target-date">
+    <button onclick="iniciarCountdown()">Iniciar</button>
+  </div>
+
+  <div class="clock">
+    <div class="unit" id="dias-unit">
+      <div class="digits">
+        <div class="digit">0</div>
+        <div class="digit">0</div>
+      </div>
+      <p>DÍAS</p>
+    </div>
+
+    <div class="unit" id="horas-unit">
+      <div class="digits">
+        <div class="digit">0</div>
+        <div class="digit">0</div>
+      </div>
+      <p>HORAS</p>
+    </div>
+
+    <div class="unit" id="minutos-unit">
+      <div class="digits">
+        <div class="digit">0</div>
+        <div class="digit">0</div>
+      </div>
+      <p>MINUTOS</p>
+    </div>
+
+    <div class="unit" id="segundos-unit">
+      <div class="digits">
+        <div class="digit">0</div>
+        <div class="digit">0</div>
+      </div>
+      <p>SEGUNDOS</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
